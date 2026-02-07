@@ -42,8 +42,8 @@ Make sure you have the following installed:
    cd Student-Database-Management
 Run the application
 
-Bash
-python main.py
+Bash python main.py
+
 📦 How to Use
 After running the application:
 Choose from the menu options to add, view, modify, or delete student data.
